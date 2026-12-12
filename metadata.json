@@ -1,0 +1,6 @@
+{
+  "name": "ClearView Kaca Film",
+  "description": "Website Resmi ClearView Kaca Film - Solusi Kaca Film, Sandblast & Sticker Profesional untuk Gedung, Kantor, Hunian & Otomotif di Bekasi & Jabodetabek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
