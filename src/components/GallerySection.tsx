@@ -28,9 +28,9 @@ export const GallerySection: React.FC = () => {
       location: 'Kawasan Industri Jabodetabek',
     },
     {
-      title: 'Cutting Sticker Logo PT Bintang Toedjoe & Sandblast',
+      title: 'Sandblast Printing Logo PT Bintang Toedjoe & Pintu Utama',
       image: '/assets/aistudio/IMG-20261211-WA0059_3ee2eb14.jpg',
-      category: 'Cutting Sticker Logo Lobby',
+      category: 'Sandblast Printing Logo Lobby',
       location: 'Kawasan Industri Pulogadung',
     },
     {

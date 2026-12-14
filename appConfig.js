@@ -72,16 +72,16 @@ export const APP_CONFIG = {
     },
     {
       id: "cutting-sticker-logo",
-      name: "Custom Cutting Sticker Logo & Signage Pintu Kaca",
+      name: "Custom Sticker Printing Sandblast & Signage Pintu Kaca",
       category: "Branding Identitas & Pintu Masuk",
-      badge: "Presisi Komputer Oracal",
-      shortDesc: "Potongan presisi logo perusahaan, teks operasional pintu kaca, signage kafe, dan ornamen grafis.",
-      fullDesc: "Pemotongan stiker komputerisasi presisi tinggi menggunakan mesin plotter mutakhir dan bahan premium Oracal Jerman. Diaplikasikan langsung pada pintu masuk lobby kantor (seperti portofolio logo PT Bintang Toedjoe), pintu smoking room kafe, petunjuk arah, jam operasional, dan kaca resepsionis. Tahan gores, daya rekat kuat, dan tidak menyisakan bekas lem.",
+      badge: "Sandblast Printing HD",
+      shortDesc: "Cetak custom sticker printing sandblast beresolusi tinggi untuk logo perusahaan, signage pintu kaca, dan branding lobby yang elegan.",
+      fullDesc: "Layanan cetak custom sticker printing sandblast beresolusi tinggi dengan detail warna tajam di atas permukaan kaca es (frosted). Diaplikasikan langsung pada pintu masuk lobby kantor (seperti portofolio logo PT Bintang Toedjoe), pintu smoking room kafe, petunjuk arah, jam operasional, dan kaca resepsionis. Memberikan perpaduan privasi buram elegan, daya rekat kuat, tahan gores, serta tidak menyisakan bekas lem.",
       features: [
-        "Potongan presisi komputer millimeter-level (Vector AI / CDR)",
-        "Bahan premium Oracal 651 Jerman, 3M, Kiwalite & vinil reflektif",
-        "Tahan air, tidak mudah sobek, dan warna tidak pudar hingga bertahun-tahun",
-        "Kombinasi elegan dengan latar belakang stiker sandblast buram"
+        "Cetak resolusi tinggi langsung di atas stiker sandblast (frosted) bertekstur elegan",
+        "Menghasilkan warna logo tajam dan detail presisi dengan efek privasi buram pada kaca",
+        "Tahan air, tahan gores, mudah dibersihkan, dan warna tidak pudar hingga bertahun-tahun",
+        "Aplikasi rapi untuk pintu masuk lobby kantor, ruang rapat, resepsionis & signage"
       ],
       serviceStatus: "Desain Mockup & Survei Gratis",
       image: "/assets/aistudio/IMG-20261211-WA0059_3ee2eb14.jpg",
@@ -158,7 +158,7 @@ export const APP_CONFIG = {
     },
     {
       id: "gal-3",
-      title: "Cutting Sticker Logo PT Bintang Toedjoe & Sandblast Pintu",
+      title: "Sandblast Printing Logo PT Bintang Toedjoe & Pintu Lobby",
       category: "Branding Pintu Lobby",
       location: "Kawasan Industri Pulogadung Jakarta",
       image: "/assets/aistudio/IMG-20261211-WA0059_3ee2eb14.jpg",
@@ -220,8 +220,8 @@ export const APP_CONFIG = {
       role: "General Affairs & Facility Lead",
       company: "PT Bintang Toedjoe (A Kalbe Company)",
       location: "Kawasan Industri Pulogadung, Jakarta",
-      projectType: "Cutting Sticker Logo PT Bintang Toedjoe & Sandblast Pintu Utama",
-      content: "Pemasangan cutting sticker logo Bintang Toedjoe pada pintu kaca utama lobby dan sandblast strip partisi dikerjakan sangat presisi. Potongannya tajam, tidak ada gelembung udara sama sekali, dan materialnya awet tahan lama. Teknisi ClearView sangat tertib K3 dan profesional.",
+      projectType: "Sandblast Printing Logo PT Bintang Toedjoe & Pintu Utama",
+      content: "Pemasangan custom sticker printing sandblast logo Bintang Toedjoe pada pintu kaca utama lobby dan partisi dikerjakan sangat rapi dan presisi. Hasil cetaknya tajam di atas tekstur buram elegan, tidak ada gelembung udara sama sekali, dan materialnya awet tahan lama. Teknisi ClearView sangat tertib K3 dan profesional.",
       rating: 5,
       projectPhoto: "/assets/aistudio/IMG-20261211-WA0059_3ee2eb14.jpg",
       category: "corporate",
@@ -354,11 +354,11 @@ export const APP_CONFIG = {
   installationProofPhotos: [
     {
       id: "proof-1",
-      title: "Cutting Sticker Logo PT Bintang Toedjoe & Sandblast Pintu Utama",
+      title: "Sandblast Printing Logo PT Bintang Toedjoe & Pintu Utama",
       client: "PT Bintang Toedjoe (A Kalbe Company)",
       location: "Kawasan Industri Pulogadung, Jakarta",
       image: "/assets/aistudio/IMG-20261211-WA0059_3ee2eb14.jpg",
-      tag: "Cutting Sticker Logo & Pintu",
+      tag: "Sandblast Printing Logo & Pintu",
       category: "corporate"
     },
     {
